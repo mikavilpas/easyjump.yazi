@@ -4,4 +4,4 @@ permissions:
   contents: read
 jobs:
   check-links:
-    uses: mikavilpas/dotfiles/.github/workflows/docs.yml@9dbacf9d7f24e02cbffc9cf23f59ffef95fcbb58 # main
+    uses: mikavilpas/dotfiles/.github/workflows/docs.yml@1544dc319604749df8a9cfe8773634d5367e90a2 # main
