@@ -5,6 +5,6 @@
 "github:BurntSushi/ripgrep" = { version = "16.0.0", exe = "rg" }
 
 # development tools
-"github:JohnnyMorganz/stylua" = "2.6.0"
+"github:JohnnyMorganz/stylua" = "2.7.0"
 "github:kjanat/actionlint" = "1.17.1"
 "github:rvben/rumdl" = "0.4.2"
