@@ -1,7 +1,7 @@
 [tools]
 # yazi dependencies
 "github:sharkdp/fd" = "10.5.2"
-"github:junegunn/fzf" = "0.75.0"
+"github:junegunn/fzf" = "0.76.0"
 "github:BurntSushi/ripgrep" = { version = "16.0.0", exe = "rg" }
 
 # development tools
