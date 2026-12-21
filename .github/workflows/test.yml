@@ -10,7 +10,7 @@ permissions:
 
 env:
   # renovate: datasource=git-refs packageName=https://github.com/sxyazi/yazi
-  YAZI_NIGHTLY_COMMIT: 289b5a17f965be9fbe60727342f14be31816d84d
+  YAZI_NIGHTLY_COMMIT: cc02615c7cfba9371273e16b911bfa0776f55a16
 
 jobs:
   build-yazi-nightly:
