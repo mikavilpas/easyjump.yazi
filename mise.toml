@@ -1,10 +1,10 @@
 [tools]
 # yazi dependencies
-"github:sharkdp/fd" = "10.5.2"
-"github:junegunn/fzf" = "0.77.0"
-"github:BurntSushi/ripgrep" = { version = "16.0.0", exe = "rg" }
+fd = "10.5.2"
+fzf = "0.77.0"
+ripgrep = "16.0.0"
 
 # development tools
-"github:JohnnyMorganz/stylua" = "2.7.0"
+stylua = "2.7.0"
 "github:kjanat/actionlint" = "1.17.1"
-"github:rvben/rumdl" = "0.5.0"
+rumdl = "0.5.0"
