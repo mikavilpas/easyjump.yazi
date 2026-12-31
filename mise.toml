@@ -1,3 +1,6 @@
+[settings]
+lockfile = true
+
 [tools]
 # yazi dependencies
 fd = "10.5.2"
