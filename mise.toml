@@ -1,5 +1,7 @@
 [settings]
 lockfile = true
+# daemons are experimental in mise
+experimental = true
 
 [tools]
 # yazi dependencies
@@ -11,3 +13,20 @@ ripgrep = "16.0.0"
 stylua = "2.7.0"
 "github:kjanat/actionlint" = "1.17.1"
 rumdl = "0.5.0"
+
+[wrappers.cypress]
+command = "pnpm"
+args = ["--filter=integration-tests", "cypress"]
+
+[daemons.dev-server]
+task = "dev-server"
+ready_port = 3000
+
+[tasks.dev-server]
+dir = "integration-tests"
+run = "pnpm tui start"
+allow_write = [".", '{{get_env(name="TMPDIR", default="")}}']
+
+[tasks.dev]
+daemons = [{ name = "dev-server", stop = "after" }]
+run = "cypress open --e2e --browser=electron"
